@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 1,
+      "name": "METRO",
+      "logoUrl": "https://cdn.petrushka-green.ru/logos/metro.png",
+      "deliveryType": "scheduled",
+      "deliveryText": "Ближайшая доставка сегодня 21:00–23:00",
+      "redirectUrl": "https://metro.ru/",
+      "isAvailable": true
+    },
+    {
+      "id": 2,
+      "name": "Ашан",
+      "logoUrl": "https://cdn.petrushka-green.ru/logos/auchan.png",
+      "deliveryType": "scheduled",
+      "deliveryText": "Ближайшая доставка сегодня 18:00–20:00",
+      "redirectUrl": "https://auchan.ru/",
+      "isAvailable": true
+    },
+    {
+      "id": 3,
+      "name": "ВкусВилл",
+      "logoUrl": "https://cdn.petrushka-green.ru/logos/vkusvill.png",
+      "deliveryType": "fast",
+      "deliveryText": "Быстрая доставка от 20 до 60 минут",
+      "redirectUrl": "https://vkuswill.ru/",
+      "isAvailable": true
+    },
+    {
+      "id": 4,
+      "name": "Виктория",
+      "logoUrl": "https://cdn.petrushka-green.ru/logos/victoria.png",
+      "deliveryType": "scheduled",
+      "deliveryText": "Ближайшая доставка сегодня 17:00–19:00",
+      "redirectUrl": "https://victoria.ru/",
+      "isAvailable": true
+    }
+  ]
+}
